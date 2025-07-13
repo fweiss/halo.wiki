@@ -1,3 +1,5 @@
+> Latest CMake is 4.0.3, latest macOS (x86-64) 14.2.rel1. macOS via brew
+
 ## Windows 10 (WSL)
 - cmake version 3.28.3
 - arm-none-eabi-g++ (15:13.2.rel1-2) 13.2.1 20231009
