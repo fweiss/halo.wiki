@@ -1,0 +1,7 @@
+## Windows 10 (WSL)
+- cmake version 3.28.3
+- arm-none-eabi-g++ (15:13.2.rel1-2) 13.2.1 20231009
+
+## macOS Sequoia 15.5
+- cmake 4.0.3
+- arm-non-eabi-++ (Arm-GNU Toolchain 13.2.rel1 (Build arm-13.7( 13.2.1 20231009)
