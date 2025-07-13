@@ -4,4 +4,4 @@
 
 ## macOS Sequoia 15.5
 - cmake 4.0.3
-- arm-non-eabi-g++ (Arm-GNU Toolchain 13.2.rel1 (Build arm-13.7( 13.2.1 20231009)
+- arm-none-eabi-g++ (Arm-GNU Toolchain 13.2.rel1 (Build arm-13.7)) 13.2.1 20231009
