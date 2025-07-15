@@ -2,7 +2,12 @@
 
 ## Windows 10 (WSL)
 - cmake version 3.28.3
-- arm-none-eabi-g++ (15:13.2.rel1-2) 13.2.1 20231009
+
+### g++
+- via cmake: GNU 13.3.0
+- via g++: g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+- via arm-none-eabi-g++: arm-none-eabi-g++ (15:13.2.rel1-2) 13.2.1 20231009
+- via apt
 
 ## macOS Sequoia 15.5
 - cmake 4.0.3
